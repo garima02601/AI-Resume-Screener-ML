@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Screener & ML Architect Platform",
+  "description": "Architectural design, interactive ML classification pipeline, NLP text preprocessing, candidate ranking, and recruiter screening platform powered by Gemini AI and ML algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

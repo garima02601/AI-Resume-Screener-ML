@@ -1,2 +1,20 @@
-# AI-Resume Screener & ML
-An AI-Powered Resume Screening and Machine Learning Classification Platform automates the traditionally manual and time-consuming recruitment triage process by evaluating candidate resumes against structured job descriptions at scale. Instead of relying solely on rigid keyword matching—which often overlooks qualified applicants due to phrasing differences—modern screening architectures combine classical Natural Language Processing (NLP), statistical machine learning classifiers, and Large Language Model (LLM) semantic reasoning. This hybrid approach ensures both high throughput for bulk applicant pipelines and nuanced contextual understanding of skills, domain experience, and educational qualifications
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/4a005275-5fb7-4aae-bbd6-4b68403f48f7
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
